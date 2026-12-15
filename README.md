@@ -1,8 +1,8 @@
 # Lantern Alley — Spot the Sneaky Changes
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Node 22](https://img.shields.io/badge/node-22-brightgreen.svg)](https://nodejs.org)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-spot--the--difference-purple.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Chapo1245/best-spot-the-difference-game-20261215-0400-chapo124574/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Chapo1245/best-spot-the-difference-game-20261215-0400-chapo124574/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 A spot-the-difference hunt across four hand-drawn scenes — a lantern-lit
 night market, a robot repair bay, a coral reef and a dawn sky harbor.
