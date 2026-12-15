@@ -1,0 +1,71 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #141021 radial-gradient(1100px 620px at 50% -8%, #33245c 0%, #141021 62%);
+  color: #fff6e3;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+}
+#app { width: 1264px; max-width: 99vw; margin: 0 auto; padding: 10px 12px 8px; }
+#hud { display: flex; align-items: center; gap: 16px; }
+#brand h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px; letter-spacing: .5px; color: #ffd97a;
+  text-shadow: 0 2px 0 #7a3b12, 0 0 22px rgba(255, 170, 60, .45);
+  white-space: nowrap;
+}
+#tagline { font-size: 14px; letter-spacing: 2.5px; text-transform: uppercase; color: #ffb3c8; margin-top: 1px; }
+#sceneTabs { display: flex; gap: 6px; flex: 1; justify-content: center; }
+#sceneTabs button {
+  background: #241a42; color: #cfc4f5; border: 2px solid #4a367d; border-radius: 12px;
+  padding: 7px 10px; font: 700 13px "Trebuchet MS", sans-serif; cursor: pointer; line-height: 1.25;
+}
+#sceneTabs button small { display: block; font-weight: 400; font-size: 11px; color: #9d8fd0; }
+#sceneTabs button.active { background: #ffb84d; border-color: #ffe1a8; color: #4a2403; }
+#sceneTabs button.active small { color: #7a4a12; }
+#sceneTabs button.done { border-color: #3fbf8f; }
+#counterBox {
+  display: flex; align-items: center; gap: 9px;
+  background: linear-gradient(180deg, #ff5d73, #d92b47);
+  border: 3px solid #ffd3da; border-radius: 16px; padding: 4px 14px 4px 12px;
+  box-shadow: 0 4px 0 #7c1226, 0 0 24px rgba(255, 70, 100, .5);
+}
+#leftCount { font-size: 52px; font-weight: 900; line-height: 1; text-shadow: 0 3px 0 rgba(0,0,0,.25); }
+#leftLabel { font-size: 13px; font-weight: 700; line-height: 1.2; text-transform: uppercase; letter-spacing: .6px; }
+#stats { display: flex; gap: 14px; }
+.stat { text-align: center; }
+.stat label { display: block; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #b7a8e8; }
+.stat strong { font-size: 26px; color: #fff; }
+#clock.low { color: #ff7186; }
+#actions { display: flex; flex-direction: column; gap: 5px; }
+#actions button, #overlayBtn {
+  background: #2e2160; color: #ffe9b8; border: 2px solid #6a4fc0; border-radius: 10px;
+  padding: 5px 12px; font: 700 14px "Trebuchet MS", sans-serif; cursor: pointer;
+}
+#actions button:hover, #overlayBtn:hover { background: #3d2c7d; }
+#hintBtn { background: #0f5f52; border-color: #2fd4ae; color: #d8fff3; }
+#timerTrack { height: 10px; background: #241a42; border-radius: 6px; margin: 9px 0 10px; overflow: hidden; border: 1px solid #4a367d; }
+#timerFill { height: 100%; width: 100%; background: linear-gradient(90deg, #2fd4ae, #ffd97a, #ff5d73); transition: width .25s linear; }
+#stageWrap { position: relative; }
+#stage { display: block; width: 1240px; max-width: 100%; border-radius: 18px; outline: none; cursor: crosshair;
+  box-shadow: 0 14px 44px rgba(0,0,0,.55); }
+#stage:focus-visible { box-shadow: 0 0 0 3px #ffd97a, 0 14px 44px rgba(0,0,0,.55); }
+#overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(16, 10, 34, .55); border-radius: 18px;
+}
+#overlay[hidden] { display: none; }
+#overlayCard {
+  background: linear-gradient(180deg, #2c1e5c, #1d1440); border: 3px solid #ffd97a; border-radius: 20px;
+  padding: 30px 44px; text-align: center; box-shadow: 0 18px 50px rgba(0,0,0,.6);
+}
+#overlayTitle { font-family: Georgia, serif; font-size: 42px; color: #ffd97a; margin-bottom: 8px; }
+#overlayText { font-size: 18px; color: #e8defc; margin-bottom: 18px; line-height: 1.45; }
+#overlayBtn { font-size: 18px; padding: 10px 26px; background: #ffb84d; color: #4a2403; border-color: #ffe1a8; }
+#foot { display: flex; align-items: center; gap: 14px; padding-top: 8px; flex-wrap: wrap; }
+#message { font-size: 15.5px; font-weight: 700; color: #ffe9b8; flex: 1 1 300px; }
+#foundChips { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; flex: 2 1 520px; }
+#foundChips span {
+  background: #0f5f52; border: 1.5px solid #2fd4ae; color: #d8fff3; border-radius: 999px;
+  font-size: 11.5px; font-weight: 700; padding: 2px 8px; white-space: nowrap;
+}
+#keys { font-size: 11.5px; color: #9d8fd0; width: 100%; text-align: center; }

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Alley — Spot the Sneaky Changes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div id="brand">
+      <h1>Lantern Alley</h1>
+      <p id="tagline">Spot the sneaky changes</p>
+    </div>
+    <nav id="sceneTabs" aria-label="Scenes"></nav>
+    <div id="counterBox">
+      <span id="leftCount">9</span>
+      <span id="leftLabel">differences<br>left to find</span>
+    </div>
+    <div id="stats">
+      <div class="stat"><label>Score</label><strong id="score">0</strong></div>
+      <div class="stat"><label>Streak</label><strong id="streak">×1</strong></div>
+      <div class="stat"><label>Time</label><strong id="clock">3:00</strong></div>
+    </div>
+    <div id="actions">
+      <button id="hintBtn" type="button">Hint <span id="hintsLeft">3</span></button>
+      <button id="pauseBtn" type="button">Pause</button>
+      <button id="restartBtn" type="button">Restart</button>
+    </div>
+  </header>
+  <div id="timerTrack"><div id="timerFill"></div></div>
+  <section id="stageWrap">
+    <canvas id="stage" width="1240" height="560" tabindex="0"
+      aria-label="Two nearly identical pictures. Click a difference, or move the ring with arrow keys and press Enter."></canvas>
+    <div id="overlay" hidden>
+      <div id="overlayCard">
+        <h2 id="overlayTitle">Scene clear!</h2>
+        <p id="overlayText"></p>
+        <button id="overlayBtn" type="button">Next scene</button>
+      </div>
+    </div>
+  </section>
+  <footer id="foot">
+    <p id="message">Click a change in either picture — a wrong click costs 5 seconds.</p>
+    <div id="foundChips" aria-label="Differences found"></div>
+    <p id="keys">Mouse: click a change &nbsp;·&nbsp; Arrows + Enter: keyboard ring &nbsp;·&nbsp; H hint &nbsp;·&nbsp; P pause &nbsp;·&nbsp; 1–4 scenes</p>
+  </footer>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
